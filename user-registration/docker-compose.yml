@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  user-registration:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: user-register
+    container_name: user-register
+    ports:
+      - "9090:9090"
+    environment:
+      - SPRING_PROFILES_ACTIVE=mysql
+      - EUREKA_CLIENT_SERVICEURL_DEFAULTZONE=http://host.docker.internal:8761/eureka
+

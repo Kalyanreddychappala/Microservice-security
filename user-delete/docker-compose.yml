@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  user-delete:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: user-delete
+    container_name: user-delete
+    ports:
+      - "9094:9094"
+    environment:
+      - SPRING_PROFILES_ACTIVE=mysql
+      - EUREKA_CLIENT_SERVICEURL_DEFAULTZONE=http://host.docker.internal:8761/eureka

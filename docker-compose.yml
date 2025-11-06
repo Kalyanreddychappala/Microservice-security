@@ -1,0 +1,107 @@
+version: '3.8'
+
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    ports:
+      - "15672:15672"
+      - "5672:5672"
+      - "15671:15671"
+      - "5671:5671"
+      - "4369:4369"
+    restart: always
+    networks:
+      - cloudnetwork
+
+  discovery-service:
+    build:
+      context: ./user-discovery-service/
+      dockerfile: Dockerfile
+    image: discovery-service
+    container_name: discovery-service
+    ports:
+      - "8761:8761"
+    networks:
+      - cloudnetwork
+
+  user-registration:
+    build:
+      context: ./user-registration/
+      dockerfile: Dockerfile
+    image: user-register
+    container_name: user-register
+    ports:
+      - "9090:9090"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+  user-read-single-record:
+    build:
+      context: ./user-read-single-record/
+      dockerfile: Dockerfile
+    image: user-single-record
+    container_name: user-single-record
+    ports:
+      - "9091:9091"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+  user-update:
+    build:
+      context: ./user-update/
+      dockerfile: Dockerfile
+    image: user-update
+    container_name: user-update
+    ports:
+      - "9093:9093"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+  user-read-all-records:
+    build:
+      context: ./user-read-all-records/
+      dockerfile: Dockerfile
+    image: user-read-all-records
+    container_name: user-read-all-records
+    ports:
+      - "9092:9092"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+  user-delete:
+    build:
+      context: ./user-delete/
+      dockerfile: Dockerfile
+    image: user-delete
+    container_name: user-delete
+    ports:
+      - "9094:9094"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+  user-api-gw:
+    build:
+      context: ./User-Api-GW/
+      dockerfile: Dockerfile
+    image: apigw
+    container_name: apigw
+    ports:
+      - "8080:8080"
+    networks:
+      - cloudnetwork
+    depends_on:
+      - discovery-service
+
+networks:
+  cloudnetwork:

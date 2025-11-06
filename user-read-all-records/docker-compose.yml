@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  user-read-all-records:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: user-read-all-records
+    container_name: user-read-all-records
+    ports:
+      - "9092:9092"
+    environment:
+      - SPRING_PROFILES_ACTIVE=mysql
+      - EUREKA_CLIENT_SERVICEURL_DEFAULTZONE=http://host.docker.internal:8761/eureka

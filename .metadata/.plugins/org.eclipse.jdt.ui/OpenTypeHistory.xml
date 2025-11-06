@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=user-read-single-record/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.co.practice.ms.read.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1755066576077"/>
+    <typeInfo handle="=user-read-all-records/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.co.practice.ms.readall.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1755069022222"/>
+    <typeInfo handle="=user-read-single-record/C:\/Program Files\/Java\/jdk-17\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/17\/docs\/api\/=/=/maven.pomderived=/true=/&lt;java.lang(Exception.class[Exception" modifiers="33" timestamp="1730313860688"/>
+    <typeInfo handle="=user-update/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.co.practice.ms.update.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1755082320914"/>
+    <typeInfo handle="=user-delete/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.co.practice.ms.delete.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1755084041730"/>
+    <typeInfo handle="=user-registration/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;in.co.practice.ms.registration.service{EmployeeService.java[EmployeeService" modifiers="513" timestamp="1754927786000"/>
+</typeInfoHistroy>

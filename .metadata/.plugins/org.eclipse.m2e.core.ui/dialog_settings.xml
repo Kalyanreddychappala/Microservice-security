@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="D:\javaprograms\Mc-practice\parctice-01\user-discovery-service"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\User-Api-GW"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-discovery-service"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-delete"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-update"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-read-all-records"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-read-single-record"/>
+			<item value="D:\javaprograms\SpringBoot-Mc\user-registration"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
